@@ -19,6 +19,9 @@ Comparative analysis of machine learning algorithms for diabetes prediction.
 - Matplotlib
 - Seaborn
 
+## Dataset
+Download from: [Kaggle Diabetes Dataset](https://www.kaggle.com/datasets/...)
+
 ## Files
 - `Diabetes.ipynb` - Complete implementation
 
